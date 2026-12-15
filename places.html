@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ที่เที่ยวห้ามพลาด - เที่ยวเชียงใหม่</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+
+    <header>
+        <nav class="navbar" aria-label="เมนูหลัก">
+            <a href="index.html" class="logo">🌿 เที่ยวเชียงใหม่</a>
+            <ul class="nav-links">
+                <li><a href="index.html">หน้าแรก</a></li>
+                <li><a href="places.html" class="active" aria-current="page">ที่เที่ยว</a></li>
+                <li><a href="food-cafe.html">คาเฟ่ & ของอร่อย</a></li>
+                <li><a href="trip-plan.html">แพลนเที่ยว</a></li>
+                <li><a href="gallery.html">แกลเลอรี & ติดต่อ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>ที่เที่ยวห้ามพลาด</h1>
+        <p>ปักหมุด 6 พิกัดยอดฮิต ครบทั้งภูเขา วัดสวย และจุดชมวิว</p>
+    </section>
+
+    <main class="container" id="main-content">
+        <section class="discover-tools" aria-label="เครื่องมือค้นหา">
+            <label for="site-search">ค้นหาสถานที่ที่อยากไป</label>
+            <div class="search-field"><span aria-hidden="true">⌕</span><input id="site-search" type="search" placeholder="ลองค้นหา เช่น ม่อนแจ่ม วัด หรือดอย..." autocomplete="off" aria-controls="search-results"></div>
+            <p class="search-help" id="search-status" aria-live="polite">พิมพ์คำค้นเพื่อกรองรายการได้ทันที</p>
+        </section>
+        <div class="card-grid" id="search-results">
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://th.bing.com/th/id/OIP.F-xql0Vs3pAMcP0eEhNvsQHaEK?w=332&h=186&c=7&r=0&o=7&pid=1.7&rm=3"
+                        alt="ม่อนแจ่ม">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.แม่ริม</span>
+                    <h3>ม่อนแจ่ม</h3>
+                    <p>นอนเต็นท์ชมทะเลหมอกยามเช้า ท่ามกลางไร่ดอกไม้เมืองหนาวและวิวภูเขาสลับซับซ้อน</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://th.bing.com/th/id/OIP.5m9qAJ461GtbW75Ud8ydHQHaFB?w=283&h=192&c=7&r=0&o=7&pid=1.7&rm=3"
+                        alt="ดอยหลวงเชียงดาว">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.เชียงดาว</span>
+                    <h3>บ้านนาเลาใหม่ ดอยหลวงเชียงดาว</h3>
+                    <p>โฮมสเตย์หลักร้อยแต่วิวหลักล้าน มองเห็นดอยหลวงเชียงดาวตั้งตระหง่านอยู่ตรงหน้า</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://th.bing.com/th/id/OIP.8yWKPat7_LXqygnqvFiHCwHaE7?w=288&h=192&c=7&r=0&o=7&pid=1.7&rm=3"
+                        alt="ประตูท่าแพ">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.เมือง</span>
+                    <h3>ประตูท่าแพ</h3>
+                    <p>แลนด์มาร์กใจกลางเมืองเชียงใหม่ จุดถ่ายรูปยอดฮิตกับกำแพงอิฐโบราณและถนนคนเดินวันอาทิตย์</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://www.tophotel.co.th/pic-2024/ct1-2%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7-%E0%B8%A1%E0%B8%8A.webp"
+                        alt="อ่างแก้ว มช.">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.เมือง</span>
+                    <h3>อ่างแก้ว มช.</h3>
+                    <p>จุดเดินเล่นรับลมเย็นช่วงพระอาทิตย์ตกดิน บรรยากาศดี มองเห็นฉากหลังเป็นดอยสุเทพ</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://tse3.mm.bing.net/th/id/OIP.xlMPCoF-0I7B-BwlaHI4gAHaEL?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="ป่าบงเปียง">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.แม่แจ่ม</span>
+                    <h3>นาขั้นบันได บ้านป่าบงเปียง</h3>
+                    <p>ชมความเขียวขจีของทุ่งนาขั้นบันไดในช่วงฤดูฝน และทุ่งรวงทองในช่วงปลายฝนต้นหนาว</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img-wrap">
+                    <img loading="lazy" decoding="async" src="https://tse4.mm.bing.net/th/id/OIP.PKoz4XIomaLj0qKVPzXZxwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="วัดอุโมงค์">
+                </div>
+                <div class="card-body">
+                    <span class="badge">อ.เมือง</span>
+                    <h3>วัดอุโมงค์ (สวนพุทธธรรม)</h3>
+                    <p>วัดเก่าแก่ที่มีอุโมงค์โบราณอันเงียบสงบ ร่มรื่นด้วยต้นไม้ใหญ่ใจกลางเมือง</p>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Chiang Mai Slow Life | เว็บไซต์แนะนำการท่องเที่ยวเชียงใหม่</p>
+    </footer>
+
+    <script src="hci.js" defer></script>
+</body>
+
+</html>
